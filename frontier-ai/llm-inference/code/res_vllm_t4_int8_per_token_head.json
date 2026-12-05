@@ -1,0 +1,43 @@
+{
+ "kv_cache_dtype": "int8_per_token_head",
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "kv_budget_gib": 10.0,
+ "eager": false,
+ "startup_s": 53.27514314651489,
+ "num_gpu_blocks": 45392,
+ "block_size": 16,
+ "kv_tokens": 726272,
+ "batch256_tok_s": 19448.503027248207,
+ "single_tok_s": 181.25238102874485,
+ "gsm8k50": 33,
+ "needle16k": 5,
+ "needle_outs": [
+  [
+   0.1,
+   "606840",
+   "606840"
+  ],
+  [
+   0.3,
+   "376992",
+   "376992"
+  ],
+  [
+   0.5,
+   "307877",
+   "307877"
+  ],
+  [
+   0.7,
+   "525853",
+   "525853"
+  ],
+  [
+   0.9,
+   "341444",
+   "341444"
+  ]
+ ],
+ "prefix_cold_s": 0.5484926700592041,
+ "prefix_warm_s": 0.5145828723907471
+}

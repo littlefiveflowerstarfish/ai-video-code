@@ -1,0 +1,84 @@
+{
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "per_tok_fp16": 28672,
+ "fp16_8192": {
+  "T": 8192,
+  "method": "fp16",
+  "formula_fp16_MiB": 224.0,
+  "measured_MiB": 224.0,
+  "ratio_vs_fp16": 1.0,
+  "seq": 8192
+ },
+ "hqq4_8192": {
+  "T": 8192,
+  "method": "hqq4",
+  "formula_fp16_MiB": 224.0,
+  "measured_MiB": 63.0,
+  "ratio_vs_fp16": 3.5555555555555554,
+  "seq": 8192
+ },
+ "hqq2_8192": {
+  "T": 8192,
+  "method": "hqq2",
+  "formula_fp16_MiB": 224.0,
+  "measured_MiB": 35.0,
+  "ratio_vs_fp16": 6.4,
+  "seq": 8192
+ },
+ "kivi4_8192": {
+  "T": 8192,
+  "method": "kivi4",
+  "formula_fp16_MiB": 224.0,
+  "measured_MiB": 70.0,
+  "ratio_vs_fp16": 3.2,
+  "seq": 8192
+ },
+ "kivi2_8192": {
+  "T": 8192,
+  "method": "kivi2",
+  "formula_fp16_MiB": 224.0,
+  "measured_MiB": 42.0,
+  "ratio_vs_fp16": 5.333333333333333,
+  "seq": 8192
+ },
+ "fp16_32768": {
+  "T": 32768,
+  "method": "fp16",
+  "formula_fp16_MiB": 896.0,
+  "measured_MiB": 896.0,
+  "ratio_vs_fp16": 1.0,
+  "seq": 32768
+ },
+ "hqq4_32768": {
+  "T": 32768,
+  "method": "hqq4",
+  "formula_fp16_MiB": 896.0,
+  "measured_MiB": 252.0,
+  "ratio_vs_fp16": 3.5555555555555554,
+  "seq": 32768
+ },
+ "hqq2_32768": {
+  "T": 32768,
+  "method": "hqq2",
+  "formula_fp16_MiB": 896.0,
+  "measured_MiB": 140.0,
+  "ratio_vs_fp16": 6.4,
+  "seq": 32768
+ },
+ "kivi4_32768": {
+  "T": 32768,
+  "method": "kivi4",
+  "formula_fp16_MiB": 896.0,
+  "measured_MiB": 280.0,
+  "ratio_vs_fp16": 3.2,
+  "seq": 32768
+ },
+ "kivi2_32768": {
+  "T": 32768,
+  "method": "kivi2",
+  "formula_fp16_MiB": 896.0,
+  "measured_MiB": 168.0,
+  "ratio_vs_fp16": 5.333333333333333,
+  "seq": 32768
+ }
+}

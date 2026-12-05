@@ -1,0 +1,54 @@
+{
+ "target": "Qwen/Qwen2.5-1.5B-Instruct",
+ "torch": "2.13.0+cu130",
+ "sdpa_FLASH_ATTENTION": "ok",
+ "sdpa_EFFICIENT_ATTENTION": "ok",
+ "sdpa_MATH": "ok",
+ "dynamic": {
+  "tok_s": 39.4445932686862,
+  "new_tokens": 256,
+  "seconds": 6.490116357803345
+ },
+ "dynamic_2": {
+  "tok_s": 42.622045818204626,
+  "new_tokens": 256,
+  "seconds": 6.00628137588501
+ },
+ "static_first_call_incl_compile": {
+  "tok_s": 8.515890356023952,
+  "new_tokens": 256,
+  "seconds": 30.061448574066162
+ },
+ "static_second_call": {
+  "tok_s": 128.5706018131856,
+  "new_tokens": 256,
+  "seconds": 1.991123914718628
+ },
+ "static_third_call": {
+  "tok_s": 131.72662924845383,
+  "new_tokens": 256,
+  "seconds": 1.9434187412261963
+ },
+ "static_identical": true,
+ "assisted_dynamic": {
+  "tok_s": 24.22307461524046,
+  "new_tokens": 256,
+  "seconds": 10.568435430526733
+ },
+ "assisted_identical": true,
+ "assisted_static": "ERROR ValueError('assisted generate is not supported with Static cache classes`')",
+ "assisted_static_2": "ERROR ValueError('assisted generate is not supported with Static cache classes`')",
+ "edit_dynamic": {
+  "tok_s": 43.14899397295246,
+  "new_tokens": 400,
+  "seconds": 9.270204544067383
+ },
+ "edit_prompt_lookup": {
+  "tok_s": 249.76617381518912,
+  "new_tokens": 400,
+  "seconds": 1.6014978885650635
+ },
+ "pld_identical": true,
+ "edit_prompt_lookup_static": "ERROR ValueError('assisted generate is not supported with Static cache classes`')",
+ "edit_prompt_lookup_static_2": "ERROR ValueError('assisted generate is not supported with Static cache classes`')"
+}

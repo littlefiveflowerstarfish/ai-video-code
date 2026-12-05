@@ -1,0 +1,7 @@
+# Unpinned: the notebooks install or print the versions used in the video.
+ipython
+openai
+pydantic
+torch
+transformers
+vllm

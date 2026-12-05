@@ -1,0 +1,29 @@
+{
+ "model": "Qwen/Qwen2.5-3B-Instruct",
+ "per_tok_fp16": 36864,
+ "fp16": {
+  "method": "fp16",
+  "ppl": 8.716203481763971,
+  "tokens_scored": 7679
+ },
+ "hqq4": {
+  "method": "hqq4",
+  "ppl": 4290.626304294321,
+  "tokens_scored": 7679
+ },
+ "hqq2": {
+  "method": "hqq2",
+  "ppl": 2388.4390460975665,
+  "tokens_scored": 7679
+ },
+ "kivi4": {
+  "method": "kivi4",
+  "ppl": 8.760602023528635,
+  "tokens_scored": 7679
+ },
+ "kivi2": {
+  "method": "kivi2",
+  "ppl": 9.425516038419094,
+  "tokens_scored": 7679
+ }
+}

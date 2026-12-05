@@ -1,0 +1,19 @@
+{
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "per_tok_fp16": 28672,
+ "pertok4": {
+  "method": "pertok4",
+  "ppl": 6203.8728314040345,
+  "tokens_scored": 7679
+ },
+ "pertok2": {
+  "method": "pertok2",
+  "ppl": 16317.85630782666,
+  "tokens_scored": 7679
+ },
+ "kivi4": {
+  "method": "kivi4",
+  "ppl": 9.778892343275196,
+  "tokens_scored": 7679
+ }
+}

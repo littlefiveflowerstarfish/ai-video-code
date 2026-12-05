@@ -1,0 +1,19 @@
+{
+ "_note": "LOCAL dry run 2026-11-26, T4-mimic settings (fp16, TRITON_ATTN, gpu_memory_utilization scaled to 0.9 x 14.74 GiB). For checking only: never shown or narrated. Colab T4 numbers will be lower.",
+ "versions": {"vllm": "0.34.0", "torch_vllm_env": "2.14.0+cu130", "transformers": "5.22.2", "sglang": "0.5.23", "sglang_kernel": "0.4.10", "torch_sglang_env": "2.14.1+cu130", "flashinfer_sglang": "0.7.2"},
+ "install_s_local": {"pip install vllm (fresh env, partly cached wheels)": 305, "uv pip install sglang (fresh env)": 206},
+ "hf_vs_vllm_64_prompts_256max": {"hf_one_at_a_time_tok_s": 46, "hf_batch16_tok_s": 455, "vllm_all64_tok_s": [3268, 3786], "x_vs_one": [71, 82], "x_vs_batch16": [7.0, 8.5]},
+ "startup_kv": {"0.9/32768": {"kv_tokens": 344256, "concurrency": 10.51}, "0.5/32768": {"kv_tokens": 123456, "concurrency": 3.77}, "0.9/4096": {"kv_tokens": 345408, "concurrency": 84.33}, "model_loading_gib": 2.98},
+ "server_load_test_users_tok_s": {"1": 177, "8": 1110, "64": [4744, 4842]},
+ "json_schema": "{ \"name\": \"Tokyo\", \"country\": \"Japan\", \"population_millions\": 13.96 }",
+ "tool_call": "get_weather {\"city\": \"Paris\"}",
+ "bench_serve_200x512in128out_c32": {"out_tok_s": 2804, "median_ttft_ms": 244, "median_tpot_ms": 8.84, "p99_itl_ms": 63.8},
+ "max_num_seqs_256req": {"128tok": {"4": 680, "32": [4732, 4962], "256": [17696, 17227]}, "64tok": {"8": 1306, "64": 6862, "256": 12108}},
+ "prefix_caching_31req_2000tok_prefix": {"off_s": [2.52, 2.54], "on_s": [0.26, 0.27]},
+ "cuda_graphs_one_user_256tok": {"eager_tok_s": [58.5, 59.5], "graphs_tok_s": [164.5, 165.4], "startup_s": {"eager": 16, "graphs": 26}},
+ "spec_ngram_textwrap_rename_1000tok": {"off_tok_s": [153.3, 161.4], "ngram_tok_s": [658.6, 640.3], "identical": true},
+ "kv_dtype_4GiB": {"auto": 149760, "int8_per_token_head": 290496, "fp8": "ValueError: FP8 KV cache is not supported by the Triton attention backend ... native FP8 (fp8e4nv) requires SM89+"},
+ "awq_7b": {"model_loading_gib": 5.29, "kv_tokens": 117248, "kernel": "MarlinLinearKernel (vLLM ships sm_75 Marlin cubins)", "tok_s_64_prompts": [3212, 2891]},
+ "race_64users_256fixed": {"vllm": [[7808, 191], [7753, 209], [7917, 148]], "sglang_triton_graphbs256": [[7825, 209], [6503, 613], [7892, 182]], "_units": "[tok/s, median TTFT ms]"},
+ "compare_load_gpu1": "see compare_results.jsonl (sglang default cuda-graph-max-bs=32 -> 64 users run without graphs: ~3000 tok/s vs vLLM ~8000; with --cuda-graph-max-bs-decode 256: 7830 vs 8016)"
+}

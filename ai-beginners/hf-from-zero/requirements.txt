@@ -1,0 +1,9 @@
+# Unpinned: the notebooks install or print the versions used in the video.
+datasets
+gradio
+huggingface-hub
+peft
+spaces
+torch
+transformers
+trl

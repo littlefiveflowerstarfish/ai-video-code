@@ -1,0 +1,8 @@
+# Unpinned: the notebooks install or print the versions used in the video.
+gymnasium[box2d]
+imageio
+ipython
+matplotlib
+numpy
+pillow
+torch

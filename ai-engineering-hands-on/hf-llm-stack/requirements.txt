@@ -1,0 +1,11 @@
+# Unpinned: the notebooks install or print the versions used in the video.
+datasets
+huggingface-hub
+ipython
+matplotlib
+peft
+safetensors
+torch
+transformers
+trl
+vllm

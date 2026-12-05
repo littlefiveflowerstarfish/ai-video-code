@@ -1,0 +1,43 @@
+{
+ "kv_cache_dtype": "int4_per_token_head",
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "kv_budget_gib": 10.0,
+ "eager": false,
+ "startup_s": 56.41215133666992,
+ "num_gpu_blocks": 88115,
+ "block_size": 16,
+ "kv_tokens": 1409840,
+ "batch256_tok_s": 16912.1467302329,
+ "single_tok_s": 148.10391394555694,
+ "gsm8k50": 0,
+ "needle16k": 0,
+ "needle_outs": [
+  [
+   0.1,
+   "606840",
+   "of of the the the the a the a, of the"
+  ],
+  [
+   0.3,
+   "376992",
+   "the the the the the the is the the and the the"
+  ],
+  [
+   0.5,
+   "307877",
+   "of of the, \ufffd the many of of all of for"
+  ],
+  [
+   0.7,
+   "525853",
+   "the / it and the the  all the the the"
+  ],
+  [
+   0.9,
+   "341444",
+   "the the * the, the and the and * and of"
+  ]
+ ],
+ "prefix_cold_s": 0.6055648326873779,
+ "prefix_warm_s": 0.5908138751983643
+}

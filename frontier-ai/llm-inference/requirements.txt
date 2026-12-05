@@ -1,0 +1,5 @@
+# Unpinned: the notebooks install or print the versions used in the video.
+kivi_cache
+torch
+transformers
+vllm

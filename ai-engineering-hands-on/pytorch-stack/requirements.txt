@@ -1,0 +1,10 @@
+# Unpinned: the notebooks install or print the versions used in the video.
+executorch
+ipython
+matplotlib
+numpy
+onnxruntime
+torch
+torchao
+torchvision
+triton
