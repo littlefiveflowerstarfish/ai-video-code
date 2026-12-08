@@ -31,7 +31,7 @@ In each video folder: `notebooks/` (Colab/Kaggle notebooks, outputs stripped, wi
 - [vLLM Explained: How It Makes LLMs Fast, How to Use It, vLLM vs SGLang (Hands-On, 2026)](ai-engineering-hands-on/vllm-explained/) · 2026-11-26 · https://youtu.be/ryvXKkbA27A · notebooks, code
 - [Hugging Face LLM Stack Explained: Transformers, PEFT, TRL and Friends, Hands-On (Free Colab, 2026)](ai-engineering-hands-on/hf-llm-stack/) · 2026-11-28 · https://youtu.be/79TJ-P6v324 · notebooks, code
 - [The PyTorch Stack Explained: Tensors, Autograd, torch.compile, FSDP2, torchao and Export, Hands-On (Free Colab, 2026)](ai-engineering-hands-on/pytorch-stack/) · 2026-11-29 · https://youtu.be/LOFUE6HAsDQ · notebooks, code
-- [The JAX Stack Explained: JAX, XLA, Flax NNX, Optax, Orbax, Grain and Pallas, Hands-On on a Free TPU (2026)](ai-engineering-hands-on/jax-stack/) · 2026-12-04 · https://youtu.be/mZIdMNsbE4Q · notebooks, code
+- [The JAX Stack Explained: JAX, XLA, Flax NNX, Optax, Orbax, Grain and Pallas, Hands-On on a Free TPU (2026)](ai-engineering-hands-on/jax-stack/) · 2026-12-04 · https://youtu.be/2K9IW1suiAY · notebooks, code
 
 ## Transformers Tutorial
 

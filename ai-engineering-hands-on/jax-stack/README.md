@@ -1,6 +1,6 @@
 # The JAX Stack Explained: JAX, XLA, Flax NNX, Optax, Orbax, Grain and Pallas, Hands-On on a Free TPU (2026)
 
-- Video: https://youtu.be/mZIdMNsbE4Q
+- Video: https://youtu.be/2K9IW1suiAY
 - Playlists: AI Engineering Hands-On
 - Made: 2026-12-04
 
